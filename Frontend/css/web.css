@@ -1,0 +1,59 @@
+/* จัดการพื้นหลังและฟอนต์พื้นฐานให้ดูสะอาดตา */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f0f2f5; /* สีพื้นหลังอ่อนๆ */
+    margin: 0;
+    display: flex;
+    justify-content: center; /* จัดคอนเทนเนอร์ให้อยู่กึ่งกลางหน้าจอแนวนอน */
+    align-items: center;    /* จัดคอนเทนเนอร์ให้อยู่กึ่งกลางหน้าจอแนวตั้ง */
+    min-height: 100vh;      /* ความสูงเต็มหน้าจอ */
+}
+
+/* 1. คอนเทนเนอร์หลัก: จัดให้กล่องอยู่ตรงกลางและห่างกันสวยงาม */
+.container {
+    display: flex;          /* เปิดใช้งาน Flexbox */
+    gap: 30px;              /* ระยะห่างระหว่างกล่องเมนู */
+    padding: 20px;
+    flex-wrap: wrap;
+    justify-content: center; /* จัดกล่องให้อยู่ตรงกลางคอนเทนเนอร์ */
+    background-color: lightcoral;
+    border-radius: 12px;
+}
+
+/* 2. สไตล์ของกล่องเมนู (Box) */
+.box {
+    background-color: #ffffff;
+    border-radius: 16px;    /* มุมโค้งมนนุ่มนวล */
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1); /* เงาจางๆ ให้ดูมีมิติ */
+    transition: transform 0.3s ease, box-shadow 0.3s ease; /* เอฟเฟกต์ตอนชี้ */
+    width: 220px;           /* กำหนดความกว้างกล่อง */
+    overflow: hidden;        /* ป้องกันเนื้อหาล้นมุมโค้ง */
+}
+
+/* เอฟเฟกต์ตอนเอาเมาส์ไปชี้ (Hover) */
+.box:hover {
+    transform: translateY(-8px); /* ขยับขึ้นเล็กน้อย */
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15); /* เงาเข้มขึ้น */
+}
+
+/* 3. จัดการลิงก์ข้างในกล่องให้เต็มกล่อง */
+.box a {
+    text-decoration: none;  /* เอาเส้นใต้ลิงก์ออก */
+    display: flex;          /* ใช้ Flexbox จัดเนื้อหาข้างในลิงก์ */
+    flex-direction: column; /* เรียงไอคอนและข้อความแนวตั้ง */
+    align-items: center;    /* จัดให้อยู่ตรงกลางตามแกนแนวนอน */
+    padding: 40px 20px;     /* ระยะห่างข้างในกล่อง */
+    color: #333;             /* สีตัวอักษรหลัก */
+}
+
+/* 4. ตกแต่งไอคอนและข้อความ */
+.banner-icon {
+    font-size: 60px;        /* ขนาดไอคอนขนาดใหญ่ */
+    margin-bottom: 20px;    /* ระยะห่างด้านล่างไอคอน */
+}
+
+.banner-label {
+    font-size: 18px;        /* ขนาดข้อความป้าย */
+    font-weight: 600;       /* ความหนาตัวอักษร */
+    color: #2c3e50;         /* สีข้อความให้ดูเข้มขึ้น */
+}

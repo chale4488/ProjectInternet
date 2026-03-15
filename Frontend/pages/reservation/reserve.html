@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="reserve.css">
+</head>
+<body>
+    <nav class="navv">
+        <a href="../../web.html">หน้าแรก</a>
+    </nav>
+    <div class="Reservation">
+        <header>
+            <label><h1>จองโต๊ะอาหาร</h1></label>
+        </header>
+        <div class="field_info">
+            <label >ชื่อ-นามสกุล</label>
+            <input class="form" name="First_name" placeholder="First_name">
+        </div> 
+        <div class="field_info">
+            <input class="form" name="Last_name" placeholder="Last_name">
+        </div>
+        <div class="field_info">
+            <label>เบอร์โทรติดต่อ</label>
+            <input class="form" name="Phone_number" placeholder="เบอร์โทร">
+        </div>
+        <div class="feild_check">
+            <label>Zone A</label>
+            <button  class="zone_btn" type="button">A1</button><button class="zone_btn" type="button">A2</button><button class="zone_btn" type="button">A3</button>
+            <label>Zone B</label>
+            <button class="zone_btn">B1</button><button class="zone_btn">B2</button><button class="zone_btn">B3</button>
+            <label>Zone C</label>
+            <button class="zone_btn">C1</button><button class="zone_btn">C2</button><button class="zone_btn">C3</button>
+        </div>
+        <a><Label>โต๊ะที่เลือก : <span id="selected-table-text">ยังไม่ได้เลือก</span></Label></a>
+        <div class="field_day">
+            <label>เลือกวันที่</label>
+            <input type="date" id="booking-date" name="booking-date">
+        </div>
+        
+        <div class="time-section">
+    <label>เลือกเวลา</label>
+        <div class="time-slots" id="timeSlots">
+            <button type="button" class="time-btn" >10:00-11.00</button>
+            <button type="button" class="time-btn" >11:00-12.00</button>
+            <button type="button" class="time-btn" >12:00-13.00</button>
+            <button type="button" class="time-btn" >13:00-14.00</button>
+            <button type="button" class="time-btn" >14:00-15.00</button>
+            <button type="button" class="time-btn" >15:00-16.00</button>
+            <button type="button" class="time-btn" >16:00-17.00</button>
+            <button type="button" class="time-btn" >17:00-18.00</button>
+        </div>
+        <p>เวลาที่เลือก : <span id="displayTime" style="color:red; font-weight:bold;">ยังไม่ได้เลือก</span></p>
+    </div>
+
+    <div class="submit_btn">
+        <button class = submit-btn onclick="submitData()">Submit</button>
+    </div>
+
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/axios@1.1.2/dist/axios.min.js"></script>
+    <script src="reserve.js"></script>
+</body>
+</html>

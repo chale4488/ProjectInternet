@@ -1,0 +1,224 @@
+/* จัดการพื้นหลังหน้าเว็บ */
+body {
+    font-family: 'Sarabun', sans-serif; /* แนะนำฟอนต์ภาษาไทยที่อ่านง่าย */
+    background: linear-gradient(135deg, #e0eafc, #cfdef3);
+    display: flex;
+    justify-content: center;
+    padding: 40px 20px;
+    margin: 0;
+}
+
+/* คอนเทนเนอร์หลักของฟอร์มจอง */
+.Reservation {
+    background: white;
+    width: 100%;
+    max-width: 500px;
+    padding: 50px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+header h1 {
+    color: #2c3e50;
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 24px;
+}
+
+/* จัดการส่วนกรอกข้อมูล */
+.field_info {
+    margin-bottom: 15px;
+}
+
+.field_info label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #555;
+}
+
+.form {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    box-sizing: border-box; /* สำคัญมากเพื่อให้ padding ไม่ล้น */
+    font-size: 16px;
+    transition: border-color 0.3s;
+}
+
+.form:focus {
+    border-color: #3498db;
+    outline: none;
+}
+
+/* จัดจัดการโซนโต๊ะ */
+.feild_check {
+    margin: 25px 0;
+    padding: 15px;
+    background: #f9f9f9;
+    border-radius: 12px;
+}
+
+.feild_check label {
+    display: block;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    font-weight: bold;
+    color: #2980b9;
+}
+
+/* สไตล์ปุ่มเลือกโต๊ะ */
+.feild_check button {
+    background: white;
+    border: 2px solid #3498db;
+    color: #3498db;
+    padding: 8px 15px;
+    margin: 5px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: all 0.2s;
+}
+
+.feild_check button:hover {
+    background: #3498db;
+    color: white;
+}
+
+/* สไตล์ปุ่มเมื่อถูกเลือก (คุณสามารถใช้ JS เติม class 'active' ได้) */
+.feild_check button.active {
+    background: #27ae60;
+    border-color: #27ae60;
+    color: white;
+}
+
+/* ส่วนเลือกวันที่ */
+.field_day {
+    margin-top: 20px;
+}
+
+.field_day label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+#booking-date {
+    width: 100%;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    font-size: 16px;
+}
+
+#selected-table-text {
+    font-weight: bold;
+    color: #e74c3c; /* สีแดงให้เห็นชัดๆ */
+    font-size: 1.2rem;
+    margin-left: 5px;
+    background-color: transparent;
+    border: 2px solid red;
+    border-radius: 5px;
+    padding: 5px;
+}
+
+/* สีปุ่มเวลาถูกเลือก */
+.table-btn.active {
+    background-color: #27ae60 !important;
+    color: white !important;
+    border-color: #27ae60 !important;
+}
+
+nav {
+    position: absolute; /* ตั้งค่าให้ลอย */
+    top: 20px;         /* ห่างจากขอบบน 20px */
+    left: 20px;        /* ห่างจากขอบซ้าย 20px */
+}
+
+nav a {
+    text-decoration: none;
+    color: #3498db;
+    font-weight: bold;
+    padding: 8px 16px;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background-color: #3498db;
+    color: white;
+}
+/* จัดตำแหน่งกลุ่มปุ่มให้อยู่กึ่งกลาง */
+.submit_btn {
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+    padding-bottom: 20px;
+}
+
+/* สไตล์พื้นฐานของปุ่ม */
+.submit-btn {
+    background: linear-gradient(135deg, #27ae60, #2ecc71); /* สีเขียวไล่เฉดให้ความรู้สึกสำเร็จ */
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    padding: 12px 40px;
+    border: none;
+    border-radius: 50px; /* ทรงมนสวยงาม */
+    cursor: pointer;
+    box-shadow: 0 4px 15px rgba(46, 204, 113, 0.3);
+    transition: all 0.3s ease;
+    width: 100%; /* ให้ยาวเต็มกล่องในมือถือ หรือกำหนดความกว้างตามชอบ */
+    max-width: 300px;
+}
+
+/* เอฟเฟกต์เมื่อเอาเมาส์ไปชี้ (Hover) */
+.submit-btn:hover {
+    transform: translateY(-2px); /* ขยับขึ้นเล็กน้อย */
+    box-shadow: 0 6px 20px rgba(46, 204, 113, 0.4);
+    background: linear-gradient(135deg, #2ecc71, #27ae60);
+}
+
+/* เอฟเฟกต์เมื่อกด (Active) */
+.submit-btn:active {
+    transform: translateY(1px); /* ขยับลงเหมือนการกดปุ่มจริง */
+    box-shadow: 0 2px 10px rgba(46, 204, 113, 0.2);
+}
+
+/* สไตล์เมื่อปุ่มถูกปิดการใช้งาน (เช่น ลืมกรอกข้อมูล) */
+.submit-btn:disabled {
+    background: #bdc3c7;
+    cursor: not-allowed;
+    box-shadow: none;
+}
+
+.time-slots {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 10px 0;
+}
+
+.time-btn {
+    padding: 8px 16px;
+    border: 2px solid #4a9eff;
+    border-radius: 8px;
+    background: white;
+    color: #4a9eff;
+    cursor: pointer;
+    font-size: 14px;
+    transition: all 0.2s;
+}
+
+.time-btn:hover {
+    background: #e8f4ff;
+}
+
+/* ✅ สไตล์ตอนเลือกแล้ว */
+.time-btn.active {
+    background: #4a9eff;
+    color: white;
+}
